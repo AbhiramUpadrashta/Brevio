@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zestaro.foo.ng/Brevio/sitemap.xml
